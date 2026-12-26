@@ -1,0 +1,16 @@
+{
+  "model": {
+    "context": 128,
+    "width": 128,
+    "heads": 4,
+    "layers": 6,
+    "dropout": 0.1
+  },
+  "seed": 42,
+  "threads": 4,
+  "steps": 400,
+  "batch_size": 4,
+  "learning_rate": 0.001,
+  "weight_decay": 0.1,
+  "clip_norm": 1.0
+}

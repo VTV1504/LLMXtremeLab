@@ -1,0 +1,12 @@
+{
+  "token": "GPT 8 block có bits/byte trung bình thấp nhất ở bước 1.000 và 2.000. Đến bước 4.000, GPT 2 block dẫn đầu trên cả ba seed, thấp hơn mốc 6 block trung bình 0,0828 bits/byte.",
+  "compute": "Ở cả ba ngân sách FLOPs đo trực tiếp, GPT 2 block có loss thấp nhất. Mô hình nông xử lý được nhiều token hơn trong cùng ngân sách tính toán. Sai lệch do làm tròn bước không quá 0,082%.",
+  "decision": "Giữ cả hai mốc. Dùng GPT 2 block khi cần đối chứng theo số tham số, GPT 6 block khi so sáu lần tính block. Không suy rộng thứ hạng ra ngoài dữ liệu và ngân sách đã đo.",
+  "curves": "Ở 400 bước, GPT 2 block nhỉnh hơn GPT 6 block 0,0186 bits/byte. Ở 1.000 bước, GPT 6 block tốt hơn 0,0517. Khoảng cách chỉ còn 0,0071 ở 2.000 bước, trước khi đảo chiều ở 4.000 bước.",
+  "undertraining": "Từ 2.000 tới 4.000 bước, validation giảm 0,350 bits/byte với 2 block và 0,260 với 6 block. Chênh lệch giữa validation và mẫu train lại tăng. Chưa thể kết luận đã hội tụ hoặc xác định thứ hạng dài hạn.",
+  "frontier": "Trong tập điểm đã đo, chỉ GPT 2 block nằm trên biên chi phí FLOPs và thời gian của B, cả khi xét riêng từng seed. Nếu giữ số token ở bước 1.000, cả bốn độ sâu đều nằm trên biên theo số tham số.",
+  "residual": "Block đầu thay đổi biểu diễn mạnh nhất. Với GPT 6 block, tỷ lệ residual giảm từ 24,66 ở block đầu xuống 0,52 ở block cuối. Cosine tương ứng tăng từ 0,15 lên 0,93. Mẫu quan sát cố định không đủ để kết luận các block sau dư thừa.",
+  "gradient": "Tỷ lệ bước có norm vượt 1 từ 83,75% ở 2 block đến 14,48% ở 8 block. Các đỉnh lớn nhất xuất hiện trong 18 bước đầu. Không có gradient không hữu hạn. Chưa thể quy chênh lệch chất lượng cho clipping.",
+  "pilot": "LR 0,001 cho điểm tốt nhất của cả hai độ sâu trên seed 42. GPT 6 block tốt hơn 0,0760 bits/byte ở mức này. Với LR 0,003, thứ hạng đảo lại và GPT 2 block nhỉnh hơn 0,0121 bits/byte.",
+  "tests": "28/28 kiểm thử đạt. Đã xác minh 120 checkpoint và 30 mốc bổ sung chỉ lưu chỉ số. Không có lượt nghiên cứu thất bại hoặc gián đoạn. Hai ô dùng lại trong pilot không được tính thành lượt huấn luyện mới."
+}

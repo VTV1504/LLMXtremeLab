@@ -1,0 +1,71 @@
+{
+  "step": 400,
+  "main": true,
+  "tokens": 204800,
+  "parameters": 837888,
+  "flops": 1167694233600,
+  "target_gpt6_step": null,
+  "target_flops": null,
+  "flops_error_pct": null,
+  "train_wall_s": 28.75284879998071,
+  "train_cpu_s": 111.5,
+  "lr": 0.001,
+  "validation": {
+    "targets": 55769,
+    "nats_per_byte": 2.4987486665707888,
+    "bits_per_byte": 3.604932309689587,
+    "perplexity": 12.167259132672019
+  },
+  "data_sha256": {
+    "starts": "c87cc951a3b9742a6fd6d5b4dbca49396d5c95e266ca9b922f9735b9405b2062",
+    "inputs": "e734fbbb5e70709d573e2b73550449bc59422da0ead94ca0919d70ff45dd61b9",
+    "targets": "0c59ff2c85104353874fa2e620360d3039ef214cb22020673a38f4d21a681229"
+  },
+  "train_probe": {
+    "targets": 8192,
+    "nats_per_byte": 2.4811489284038544,
+    "bits_per_byte": 3.5795412547152066,
+    "perplexity": 11.95499196018829
+  },
+  "activations": [
+    {
+      "input_l2": 0.6065711975097656,
+      "output_l2": 14.83833122253418,
+      "max_output_l2": 20.280261993408203,
+      "residual_ratio": 24.525028228759766,
+      "relative_change": 24.67416763305664,
+      "cosine": 0.1580081284046173
+    },
+    {
+      "input_l2": 14.83833122253418,
+      "output_l2": 20.69199562072754,
+      "max_output_l2": 25.459375381469727,
+      "residual_ratio": 0.5048376321792603,
+      "relative_change": 0.5147270560264587,
+      "cosine": 0.9702640771865845
+    },
+    {
+      "input_l2": 20.69199562072754,
+      "output_l2": 23.788009643554688,
+      "max_output_l2": 33.65234375,
+      "residual_ratio": 0.23058952391147614,
+      "relative_change": 0.20087578892707825,
+      "cosine": 0.9921082258224487
+    },
+    {
+      "input_l2": 23.788009643554688,
+      "output_l2": 26.684232711791992,
+      "max_output_l2": 40.85124588012695,
+      "residual_ratio": 0.19444383680820465,
+      "relative_change": 0.1808447539806366,
+      "cosine": 0.9916324615478516
+    }
+  ],
+  "train_loss_interval": 2.5100000429153444,
+  "train_loss_last100": 2.5100000429153444,
+  "eval_wall_s": 5.897209200018551,
+  "peak_working_set_bytes": 351158272,
+  "checkpoint_sha256": "a2ee8709948fa727fc659349c613b220ae449f3cbc24a014d93afe51c30cf378",
+  "checkpoint_io_s": 0.2711707999696955,
+  "elapsed_s": 34.97097929997835
+}

@@ -1,0 +1,27 @@
+{
+  "job": "B-d2-s44-lr10",
+  "config": {
+    "model": {
+      "context": 128,
+      "width": 128,
+      "heads": 4,
+      "layers": 2,
+      "dropout": 0.1
+    },
+    "seed": 44,
+    "threads": 4,
+    "steps": 4000,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "weight_decay": 0.1,
+    "clip_norm": 1.0
+  },
+  "tokens": 2048000,
+  "train_wall_s": 154.11158840014832,
+  "train_cpu_s": 602.28125,
+  "elapsed_s": 161.61080040002707,
+  "eval_wall_s": 6.669139600126073,
+  "save_wall_s": 0.3527859000605531,
+  "final_hash": "042f7c57e8d1184face063562ab8c4a4ca79a81d9bb542a2977b50ab41dc16e7",
+  "peak_bytes": 324927488
+}

@@ -1,0 +1,73 @@
+{
+  "scaling": {
+    "depths": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "seed_order": [
+      42,
+      43,
+      44
+    ],
+    "depth_order": [
+      [
+        6,
+        2,
+        8,
+        4
+      ],
+      [
+        4,
+        8,
+        2,
+        6
+      ],
+      [
+        2,
+        6,
+        4,
+        8
+      ]
+    ],
+    "eval_steps": [
+      0,
+      100,
+      200,
+      300,
+      400
+    ],
+    "train_probe_targets": 8192
+  },
+  "study": {
+    "reference_config": "configs/phase1.json",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "protocol": "tinyshakespeare-raw-bytes-90-5-5-contiguous-v1",
+    "corpus_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+    "training_tokens_per_seed": 204800,
+    "validation_targets": 55769,
+    "primary_metric": "bits_per_byte"
+  },
+  "base": {
+    "model": {
+      "context": 128,
+      "width": 128,
+      "heads": 4,
+      "layers": 6,
+      "dropout": 0.1
+    },
+    "seed": 42,
+    "threads": 4,
+    "steps": 400,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "weight_decay": 0.1,
+    "clip_norm": 1.0
+  },
+  "runner_sha256": "b1aec4151d8969ffee757b936d35b0d1d4af5dbf4ceaf150f34c5f5673af226a"
+}

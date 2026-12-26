@@ -1,0 +1,62 @@
+{
+  "format": "gpt-phase1-v1",
+  "config": {
+    "model": {
+      "context": 128,
+      "width": 128,
+      "heads": 4,
+      "layers": 6,
+      "dropout": 0.1
+    },
+    "seed": 43,
+    "threads": 4,
+    "steps": 400,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "weight_decay": 0.1,
+    "clip_norm": 1.0
+  },
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.10.0+cpu",
+    "psutil": "7.2.2",
+    "platform": "Windows-11-10.0.29728-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "threads": 4,
+    "device": "cpu",
+    "precision": "float32",
+    "source_sha256": {
+      "__init__.py": "d709b802b054d0546c95803717289e388b8e5766188818f47ce75a821b99cfe8",
+      "__main__.py": "f1e2fa713c246aeccbbb7ae8fdc9315ceaf802caeebb7ed77d77af1ff1830bca",
+      "benchmark.py": "598771e08cfc68f3aa0acc69198b2285f62321f534b99a3e26d87f98f318dfcf",
+      "data.py": "fb0da34c95bd5e99789861e6685ff06e9e510dcb15fe6f3d2427ac64b9597a79",
+      "experiment.py": "f51482ccea269c5bad728d64edc7bc01d51725ba3b3b5472459482c5fe3e080b",
+      "model.py": "7519a75745a92e66343e3a51266bc6482b28bf137bb5606109ed5d42e74d0d55"
+    }
+  },
+  "protocol": "tinyshakespeare-raw-bytes-90-5-5-contiguous-v1",
+  "corpus_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "train_bytes": 1003854,
+  "validation_bytes": 55770,
+  "parameters": 1232128,
+  "weights_bytes": 4928512,
+  "optimizer": "AdamW, betas=(0.9,0.95), constant LR, decay matrices only",
+  "training_tokens": 204800,
+  "train_wall_s": 39.5439025000087,
+  "train_cpu_s": 153.234375,
+  "train_tokens_s": 5179.053837692295,
+  "train_and_validation_wall_s": 42.327326700033154,
+  "validation_initial": {
+    "targets": 55769,
+    "nats_per_byte": 5.550102220343172,
+    "bits_per_byte": 8.00710494971592,
+    "perplexity": 257.2638521609994
+  },
+  "validation_final": {
+    "targets": 55769,
+    "nats_per_byte": 2.5037151541122755,
+    "bits_per_byte": 3.612097436636327,
+    "perplexity": 12.227837981096702
+  },
+  "checkpoint_sha256": "82ce2c8aa8aa5964e0368ce3d63b6c8746195e144f687c5fdf6867600c232bb0"
+}

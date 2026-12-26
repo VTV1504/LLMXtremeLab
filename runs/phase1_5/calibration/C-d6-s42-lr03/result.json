@@ -1,0 +1,27 @@
+{
+  "job": "C-d6-s42-lr03",
+  "config": {
+    "model": {
+      "context": 128,
+      "width": 128,
+      "heads": 4,
+      "layers": 6,
+      "dropout": 0.1
+    },
+    "seed": 42,
+    "threads": 4,
+    "steps": 1000,
+    "batch_size": 4,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.1,
+    "clip_norm": 1.0
+  },
+  "tokens": 512000,
+  "train_wall_s": 106.66773929999908,
+  "train_cpu_s": 412.609375,
+  "elapsed_s": 117.71883990004426,
+  "eval_wall_s": 10.480991099961102,
+  "save_wall_s": 0.46196740004234016,
+  "final_hash": "81d9553ff1ff7165ca09e19bfafbc8bddd8a47ab57d64dfc74c09958c042baae",
+  "peak_bytes": 380465152
+}

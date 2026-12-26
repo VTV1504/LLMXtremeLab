@@ -1,0 +1,52 @@
+{
+  "verified": {
+    "checkpoints_rescored": 120,
+    "observations_verified": 150,
+    "tokens": 26624000,
+    "jobs": 16,
+    "frozen_files_verified": 109,
+    "elapsed_s": 177.17195479996735
+  },
+  "execution": {
+    "elapsed_s": 4900.803749084473,
+    "jobs": [
+      "B-d2-s42-lr10",
+      "B-d6-s42-lr10",
+      "B-d8-s42-lr10",
+      "B-d4-s42-lr10",
+      "B-d4-s43-lr10",
+      "B-d8-s43-lr10",
+      "B-d2-s43-lr10",
+      "B-d6-s43-lr10",
+      "B-d2-s44-lr10",
+      "B-d6-s44-lr10",
+      "B-d4-s44-lr10",
+      "B-d8-s44-lr10",
+      "C-d2-s42-lr03",
+      "C-d6-s42-lr03",
+      "C-d2-s42-lr30",
+      "C-d6-s42-lr30"
+    ]
+  },
+  "costs": {
+    "tokens": 26624000,
+    "flops": 185623117824000,
+    "wall_s": 4501.387196200783,
+    "cpu_s": 17618.6875,
+    "eval_s": 201.32587389968103,
+    "write_s": 7.9000347995897755,
+    "elapsed_s": 4717.038449500164
+  },
+  "counts": {
+    "curves": 162,
+    "means": 42,
+    "paired": 66,
+    "pareto": 506,
+    "pilot": 3,
+    "layers": 576,
+    "runs": 16,
+    "gradients": 52000,
+    "intervals": 520
+  },
+  "analysis_elapsed_s": 179.72202750004362
+}

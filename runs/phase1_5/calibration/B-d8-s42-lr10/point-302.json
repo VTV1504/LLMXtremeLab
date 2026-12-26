@@ -1,0 +1,27 @@
+{
+  "step": 302,
+  "main": false,
+  "tokens": 154624,
+  "parameters": 1626368,
+  "flops": 1732817977344,
+  "target_gpt6_step": 400,
+  "target_flops": 1731408691200,
+  "flops_error_pct": 0.08139534883720931,
+  "train_wall_s": 41.863585800048895,
+  "train_cpu_s": 162.984375,
+  "lr": 0.001,
+  "validation": {
+    "targets": 55769,
+    "nats_per_byte": 2.5291990500986423,
+    "bits_per_byte": 3.648862926998388,
+    "perplexity": 12.543455432758838
+  },
+  "data_sha256": {
+    "starts": "0c24bd1bbba50cc10cb037d7751a0a0c400a807b01e262c79993d270541665a7",
+    "inputs": "bd9ba5571b83fcdf77b774f5b926a8f8a9c21a6e72912e2dfeb128b59e10c5eb",
+    "targets": "2a75d159da0db2b464fcb5c6d987a9200d1463ba758e45c336772483848a786f"
+  },
+  "eval_wall_s": 10.759608800057322,
+  "peak_working_set_bytes": 405094400,
+  "elapsed_s": 53.00822519999929
+}

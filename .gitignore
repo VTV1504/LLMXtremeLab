@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+runs/*
+!runs/phase1-seed42/
+!runs/phase1-study/
+!runs/phase1-scaling/

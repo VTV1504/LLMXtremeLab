@@ -1,0 +1,27 @@
+{
+  "job": "C-d2-s42-lr03",
+  "config": {
+    "model": {
+      "context": 128,
+      "width": 128,
+      "heads": 4,
+      "layers": 2,
+      "dropout": 0.1
+    },
+    "seed": 42,
+    "threads": 4,
+    "steps": 1000,
+    "batch_size": 4,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.1,
+    "clip_norm": 1.0
+  },
+  "tokens": 512000,
+  "train_wall_s": 37.485267299984116,
+  "train_cpu_s": 146.21875,
+  "elapsed_s": 41.55291500000749,
+  "eval_wall_s": 3.7109149000025354,
+  "save_wall_s": 0.2423296999768354,
+  "final_hash": "81fa46b6d1d5d7de638702b009b893ba15e616a34bebb614b2a087baace47cba",
+  "peak_bytes": 322826240
+}

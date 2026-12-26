@@ -1,0 +1,122 @@
+{
+  "stage": "II.1",
+  "date": "2026-12-25",
+  "request": "prompts/phase_2/2-1.md",
+  "git_commit": null,
+  "git_status": "not_a_git_repository",
+  "status": "correctness_passed_pending_PI_review",
+  "training_authorized": false,
+  "optimizer_updates": 0,
+  "train_tokens": 0,
+  "validation_corpus_scored": false,
+  "final_test_opened": false,
+  "baseline_manifest_sha256": "780a161b4381416c33d92ae503af25970c26de6fc125030fbc98fa194f416c22",
+  "before": {
+    "snapshot_members": 110,
+    "worktree_delta": [
+      "prompts/phase_2/2-1.md"
+    ],
+    "request_sha256": "9f28fd2058af8f931600bac70f53148a4b7e01fc3448a6fdfbf6185b86be9ddd",
+    "baseline": 42,
+    "corpus": 1,
+    "checkpoints": 136,
+    "selected": 6,
+    "execution": 5,
+    "artifacts": 19,
+    "frozen_matched": 108,
+    "archive": 1,
+    "files": 611,
+    "tree_sha256": "a6b99a87449531c30ed0def17c025b23912bcbeed4275a1bc6b9ffe5819e9295",
+    "elapsed_s": 2.67373649997171
+  },
+  "after": {
+    "snapshot_members": 110,
+    "worktree_delta": [
+      "prompts/phase_2/2-1.md"
+    ],
+    "request_sha256": "9f28fd2058af8f931600bac70f53148a4b7e01fc3448a6fdfbf6185b86be9ddd",
+    "baseline": 42,
+    "corpus": 1,
+    "checkpoints": 136,
+    "selected": 6,
+    "execution": 5,
+    "artifacts": 19,
+    "frozen_matched": 108,
+    "archive": 1,
+    "files": 611,
+    "tree_sha256": "a6b99a87449531c30ed0def17c025b23912bcbeed4275a1bc6b9ffe5819e9295",
+    "elapsed_s": 2.7590316999703646
+  },
+  "snapshot_prompt_sha256": "83a2e5fd6984aa94635f463bbbe126bfcd1701100b205dd08d384a05342fb0d0",
+  "frozen_check_status": "historical_worktree_mismatch_current_prompt_only",
+  "snapshot_archive_sha256": "c05d1c999c42f792464db008e9d74f82f6360d94e18f62e041e3ac3548048efd",
+  "config": {
+    "p": 0,
+    "c": 2,
+    "q": 0,
+    "R": 3,
+    "P": 2,
+    "L": 6,
+    "physical_parameters": 443648,
+    "model": {
+      "context": 128,
+      "width": 128,
+      "heads": 4,
+      "layers": 2,
+      "dropout": 0.1,
+      "vocab": 256
+    },
+    "init": "physical"
+  },
+  "reference": {
+    "path": "runs/phase1_5/calibration/B-d2-s42-lr10/step-4000.pt",
+    "sha256": "651eea1e6879cb26ef077a104d28e9f51275af13b6591e36b99284943347c11a",
+    "receipt": "runs/phase1_5/calibration/B-d2-s42-lr10/step-4000.json",
+    "metrics": "runs/phase1_5/calibration/B-d2-s42-lr10/point-4000.json",
+    "seed": 42,
+    "blocks": 2,
+    "step": 4000
+  },
+  "test_results": "docs/stage2/stage2_1_test_results.json",
+  "test_budget_seconds": 900,
+  "worker_seconds": [
+    7.242,
+    6.632,
+    2.685
+  ],
+  "cpu_threads": 4,
+  "source_sha256": {
+    "recursive_gpt/__init__.py": "af050b0cb52f41cc4223af472e5c8ee2246f57b30286046a0426a42b96dde2ea",
+    "recursive_gpt/diagnostics.py": "c34a31d7687eddcf24230181cfb200ecdb14c1852ba7935e0f64ac3eea9510ae",
+    "recursive_gpt/model.py": "048be59898a872c6a32e47cc56043b68507b598706a9d95f32655aedf1d1683e",
+    "tests/test_recursive_gpt.py": "541bfe66f628e7dd8748f9e677a8ec71612a7d772309879c0c3abcd8502cbb4d",
+    "tests/stage2_1_resources.py": "36c23c4dbbc097a84e1237603b7948d06c9bb5dc02e2707777f0830f3024370c"
+  },
+  "deliverables": [
+    "stage2_design.md",
+    "experiment_protocol.md",
+    "experiment_matrix.md",
+    "acceptance_test_plan.md",
+    "stage2_1_implementation_report.md",
+    "stage2_1_correctness_report.md",
+    "stage2_1_gradient_diagnostics.md",
+    "stage2_1_initialization_diagnostics.md",
+    "stage2_1_resource_estimate.md",
+    "stage2_1_test_results.json",
+    "stage2_1_manifest.json",
+    "stage2_2_training_proposal.md"
+  ],
+  "artifacts_sha256": {
+    "docs/stage2/stage2_design.md": "bc6c1dce059345c5856837b1baa16dff4a9e6308f6c57b841323e94c217b2f34",
+    "docs/stage2/experiment_protocol.md": "ea2ec6c1ab3b8046d95d5ebee83fbd32ec76dc5399ed69d48d1a5cdabae8d44d",
+    "docs/stage2/experiment_matrix.md": "a14b111a965369ca0b2558add619bc79f53b516fb4c2f57dd9fdd695ed0c4a0a",
+    "docs/stage2/acceptance_test_plan.md": "e5c6305524e2b3689ec54271c15fdc5d2faa601e68e89481610478458dd3fcb4",
+    "docs/stage2/stage2_1_implementation_report.md": "35030f1ccefd4f5c079886f8a30d17f648dd24fd51dbe51f17c343aa71f3ca03",
+    "docs/stage2/stage2_1_correctness_report.md": "fa2effeeefb6f1eb7da64b34dc9ccf79f6a45bd84c7493624e20e83881f893f7",
+    "docs/stage2/stage2_1_gradient_diagnostics.md": "27d0d7288a9ed2b7553492f1c153374791bc569ffd6ddcb3c7d700427ea1454a",
+    "docs/stage2/stage2_1_initialization_diagnostics.md": "18cf58300e7ec244f8de2596843bb5fce248fa1041e9a96727704f948c24d024",
+    "docs/stage2/stage2_1_resource_estimate.md": "32b1e76bb1a39ec8b8856d715cf053cfd4db0fe9c4817aa522c9ee732afa4278",
+    "docs/stage2/stage2_1_test_results.json": "3d4c8abbb8b52b60bc70673caf17c0785e6c2aceb1552a55503dc19203837db0",
+    "docs/stage2/stage2_2_training_proposal.md": "6743df062abc9227046959c79d8152dafe8fe6373e9cee6c6ceb4bdee2e60c08"
+  }
+}

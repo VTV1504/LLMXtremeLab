@@ -1,0 +1,9 @@
+{
+  "reference_config": "configs/phase1.json",
+  "seeds": [42, 43, 44],
+  "protocol": "tinyshakespeare-raw-bytes-90-5-5-contiguous-v1",
+  "corpus_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "training_tokens_per_seed": 204800,
+  "validation_targets": 55769,
+  "primary_metric": "bits_per_byte"
+}

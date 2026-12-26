@@ -1,0 +1,39 @@
+{
+  "format": "phase1_5_v1",
+  "config": {
+    "model": {
+      "context": 128,
+      "width": 128,
+      "heads": 4,
+      "layers": 6,
+      "dropout": 0.1
+    },
+    "seed": 42,
+    "threads": 4,
+    "steps": 4000,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "weight_decay": 0.1,
+    "clip_norm": 1.0
+  },
+  "plan_sha256": "288182f17d7ffb2f20fb8b163087bf05667143bb3e6ae23adb50806a9ed8c944",
+  "sources": {
+    "phase1_5/__init__.py": "b690910699517707cdf650742f9f0d1f9738a389641c716addbec38ea40ef4d9",
+    "phase1_5/diagnostics.py": "a80dbe1df5251c5cc12e0843377c4e91033bb13cd75bdb5eff1bef8475d33d87",
+    "phase1_5/engine.py": "3b5b870d218ce47586085480d711ef5672885af0abb81e77219caa59e208e23a",
+    "phase1_5/execute.py": "074dd9ded901a78caa0b948e1b0483c96ae2aa7c4a67dcc4adae5c95ea72f7b2",
+    "phase1_5/protocol.py": "a81c28b5fe765a2c697c9acbb0eb83c0008f3bbf6e3cc775e32c7a9250f8281b"
+  },
+  "protocol": "tinyshakespeare-raw-bytes-90-5-5-contiguous-v1",
+  "corpus_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "step": 100,
+  "next_step": 101,
+  "sampler_hashes": {
+    "starts": "0a28325073736cbb8f83e4d61b110e3846a0a34b3a039077dcffaac629b88098",
+    "inputs": "d4acd6538edfb383164bed231d5f736125989e296e80329e7e6dd8e35a6f7bc0",
+    "targets": "04ffd924063a35fe15df4f2feac1585e070faf1e293e196537b403b6178fb8ce"
+  },
+  "diagnostics": true,
+  "sha256": "8e3d330d7df943b469994d0569f6b72d4113949417dad56ded5a15c83a39dbc0",
+  "save_wall_s": 0.06890449998900294
+}

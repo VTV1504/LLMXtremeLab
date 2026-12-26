@@ -1,0 +1,359 @@
+{
+  "plan": {
+    "reference": "configs/phase1.json",
+    "budget": {
+      "max_runs": 18,
+      "max_tokens": 27648000,
+      "max_seconds": 10800,
+      "min_ram_gib": 2,
+      "min_disk_gib": 3
+    },
+    "B": {
+      "seed_and_depth_order": [
+        [
+          42,
+          [
+            2,
+            6,
+            8,
+            4
+          ]
+        ],
+        [
+          43,
+          [
+            4,
+            8,
+            2,
+            6
+          ]
+        ],
+        [
+          44,
+          [
+            2,
+            6,
+            4,
+            8
+          ]
+        ]
+      ],
+      "lr": 0.001,
+      "steps": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        1000,
+        2000,
+        4000
+      ],
+      "matched_gpt6_steps": [
+        400,
+        1000,
+        1300
+      ]
+    },
+    "C": {
+      "seed": 42,
+      "depths": [
+        2,
+        6
+      ],
+      "learning_rates": [
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "steps": [
+        0,
+        100,
+        200,
+        300,
+        400,
+        1000
+      ],
+      "reuse_verified_B": true
+    },
+    "validation_targets": 55769,
+    "probe_targets": 8192,
+    "activation_probe_targets": 512,
+    "primary_metric": "validation_bits_per_byte",
+    "comparison": "paired by seed, final fixed step, sample SD",
+    "frontiers": [
+      "parameters_at_fixed_steps",
+      "training_flops",
+      "train_wall_seconds"
+    ],
+    "schedule": "constant",
+    "flops_per_token": "6 * (layers * (12*d*d + 2*T*d) + d*V)",
+    "benchmark": "one fresh inference process per final trained model"
+  },
+  "started": 1798106813.233293,
+  "code": {
+    "phase1_5/__init__.py": "b690910699517707cdf650742f9f0d1f9738a389641c716addbec38ea40ef4d9",
+    "phase1_5/diagnostics.py": "a80dbe1df5251c5cc12e0843377c4e91033bb13cd75bdb5eff1bef8475d33d87",
+    "phase1_5/engine.py": "3b5b870d218ce47586085480d711ef5672885af0abb81e77219caa59e208e23a",
+    "phase1_5/execute.py": "074dd9ded901a78caa0b948e1b0483c96ae2aa7c4a67dcc4adae5c95ea72f7b2",
+    "phase1_5/protocol.py": "a81c28b5fe765a2c697c9acbb0eb83c0008f3bbf6e3cc775e32c7a9250f8281b"
+  },
+  "jobs": {
+    "B-d2-s42-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 2,
+        "dropout": 0.1
+      },
+      "seed": 42,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "B-d6-s42-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 6,
+        "dropout": 0.1
+      },
+      "seed": 42,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "B-d8-s42-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 8,
+        "dropout": 0.1
+      },
+      "seed": 42,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "B-d4-s42-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 4,
+        "dropout": 0.1
+      },
+      "seed": 42,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "B-d4-s43-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 4,
+        "dropout": 0.1
+      },
+      "seed": 43,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "B-d8-s43-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 8,
+        "dropout": 0.1
+      },
+      "seed": 43,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "B-d2-s43-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 2,
+        "dropout": 0.1
+      },
+      "seed": 43,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "B-d6-s43-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 6,
+        "dropout": 0.1
+      },
+      "seed": 43,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "B-d2-s44-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 2,
+        "dropout": 0.1
+      },
+      "seed": 44,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "B-d6-s44-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 6,
+        "dropout": 0.1
+      },
+      "seed": 44,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "B-d4-s44-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 4,
+        "dropout": 0.1
+      },
+      "seed": 44,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "B-d8-s44-lr10": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 8,
+        "dropout": 0.1
+      },
+      "seed": 44,
+      "threads": 4,
+      "steps": 4000,
+      "batch_size": 4,
+      "learning_rate": 0.001,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "C-d2-s42-lr03": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 2,
+        "dropout": 0.1
+      },
+      "seed": 42,
+      "threads": 4,
+      "steps": 1000,
+      "batch_size": 4,
+      "learning_rate": 0.0003,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "C-d6-s42-lr03": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 6,
+        "dropout": 0.1
+      },
+      "seed": 42,
+      "threads": 4,
+      "steps": 1000,
+      "batch_size": 4,
+      "learning_rate": 0.0003,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "C-d2-s42-lr30": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 2,
+        "dropout": 0.1
+      },
+      "seed": 42,
+      "threads": 4,
+      "steps": 1000,
+      "batch_size": 4,
+      "learning_rate": 0.003,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    },
+    "C-d6-s42-lr30": {
+      "model": {
+        "context": 128,
+        "width": 128,
+        "heads": 4,
+        "layers": 6,
+        "dropout": 0.1
+      },
+      "seed": 42,
+      "threads": 4,
+      "steps": 1000,
+      "batch_size": 4,
+      "learning_rate": 0.003,
+      "weight_decay": 0.1,
+      "clip_norm": 1.0
+    }
+  }
+}

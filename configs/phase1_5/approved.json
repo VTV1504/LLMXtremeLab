@@ -1,0 +1,18 @@
+{
+  "reference": "configs/phase1.json",
+  "budget": {"max_runs": 18, "max_tokens": 27648000, "max_seconds": 10800, "min_ram_gib": 2, "min_disk_gib": 3},
+  "B": {
+    "seed_and_depth_order": [[42, [2, 6, 8, 4]], [43, [4, 8, 2, 6]], [44, [2, 6, 4, 8]]],
+    "lr": 0.001,
+    "steps": [0,100,200,300,400,1000,2000,4000],
+    "matched_gpt6_steps": [400,1000,1300]
+  },
+  "C": {"seed": 42, "depths": [2,6], "learning_rates": [0.0003,0.001,0.003], "steps": [0,100,200,300,400,1000], "reuse_verified_B": true},
+  "validation_targets": 55769, "probe_targets": 8192, "activation_probe_targets": 512,
+  "primary_metric": "validation_bits_per_byte",
+  "comparison": "paired by seed, final fixed step, sample SD",
+  "frontiers": ["parameters_at_fixed_steps", "training_flops", "train_wall_seconds"],
+  "schedule": "constant",
+  "flops_per_token": "6 * (layers * (12*d*d + 2*T*d) + d*V)",
+  "benchmark": "one fresh inference process per final trained model"
+}

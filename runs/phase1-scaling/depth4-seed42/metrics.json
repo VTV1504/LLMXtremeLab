@@ -1,0 +1,150 @@
+{
+  "format": "gpt-phase1-v1",
+  "config": {
+    "model": {
+      "context": 128,
+      "width": 128,
+      "heads": 4,
+      "layers": 4,
+      "dropout": 0.1
+    },
+    "seed": 42,
+    "threads": 4,
+    "steps": 400,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "weight_decay": 0.1,
+    "clip_norm": 1.0
+  },
+  "protocol": "tinyshakespeare-raw-bytes-90-5-5-contiguous-v1",
+  "corpus_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.10.0+cpu",
+    "psutil": "7.2.2",
+    "platform": "Windows-11-10.0.29728-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "threads": 4,
+    "device": "cpu",
+    "precision": "float32",
+    "source_sha256": {
+      "__init__.py": "d709b802b054d0546c95803717289e388b8e5766188818f47ce75a821b99cfe8",
+      "__main__.py": "f1e2fa713c246aeccbbb7ae8fdc9315ceaf802caeebb7ed77d77af1ff1830bca",
+      "benchmark.py": "598771e08cfc68f3aa0acc69198b2285f62321f534b99a3e26d87f98f318dfcf",
+      "data.py": "fb0da34c95bd5e99789861e6685ff06e9e510dcb15fe6f3d2427ac64b9597a79",
+      "experiment.py": "f51482ccea269c5bad728d64edc7bc01d51725ba3b3b5472459482c5fe3e080b",
+      "model.py": "7519a75745a92e66343e3a51266bc6482b28bf137bb5606109ed5d42e74d0d55"
+    }
+  },
+  "train_bytes": 1003854,
+  "validation_bytes": 55770,
+  "parameters": 837888,
+  "weights_bytes": 3351552,
+  "optimizer": "AdamW, betas=(0.9,0.95), constant LR, decay matrices only",
+  "training_tokens": 204800,
+  "target_stream_sha256": "17fcf1249155a03fb4640c2e8e890ea4d4b8654b7c37d9bf8589350b810cb0c3",
+  "train_wall_s": 25.846501199994236,
+  "train_cpu_s": 101.078125,
+  "train_tokens_s": 7923.70303490229,
+  "train_and_validation_wall_s": 31.49600649997592,
+  "validation_initial": {
+    "targets": 55769,
+    "nats_per_byte": 5.524469441652243,
+    "bits_per_byte": 7.9701246670143115,
+    "perplexity": 250.75326348489384
+  },
+  "validation_final": {
+    "targets": 55769,
+    "nats_per_byte": 2.479345553571411,
+    "bits_per_byte": 3.5769395347875763,
+    "perplexity": 11.933452056662778
+  },
+  "curve": [
+    {
+      "step": 0,
+      "training_tokens": 0,
+      "train_interval_loss": null,
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 5.527380436658859,
+        "bits_per_byte": 7.974324345074409,
+        "perplexity": 251.4842684424772
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 5.524469441652243,
+        "bits_per_byte": 7.9701246670143115,
+        "perplexity": 250.75326348489384
+      }
+    },
+    {
+      "step": 100,
+      "training_tokens": 51200,
+      "train_interval_loss": 3.0793989968299864,
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 2.6142488420009613,
+        "bits_per_byte": 3.7715638400045024,
+        "perplexity": 13.656953993805422
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 2.6604548469008145,
+        "bits_per_byte": 3.8382250141328114,
+        "perplexity": 14.302793200540435
+      }
+    },
+    {
+      "step": 200,
+      "training_tokens": 102400,
+      "train_interval_loss": 2.59639803647995,
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 2.5297393798828125,
+        "bits_per_byte": 3.6496424580984552,
+        "perplexity": 12.550234866725672
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 2.548565757770754,
+        "bits_per_byte": 3.6768031801152903,
+        "perplexity": 12.788748459719736
+      }
+    },
+    {
+      "step": 300,
+      "training_tokens": 153600,
+      "train_interval_loss": 2.5437580299377442,
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 2.507352724671364,
+        "bits_per_byte": 3.617345341642807,
+        "perplexity": 12.272398601603463
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 2.5108794553135936,
+        "bits_per_byte": 3.6224333384509033,
+        "perplexity": 12.315756456603511
+      }
+    },
+    {
+      "step": 400,
+      "training_tokens": 204800,
+      "train_interval_loss": 2.5087592458724974,
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 2.4693243503570557,
+        "bits_per_byte": 3.5624819946064856,
+        "perplexity": 11.814461717532593
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 2.479345553571411,
+        "bits_per_byte": 3.5769395347875763,
+        "perplexity": 11.933452056662778
+      }
+    }
+  ],
+  "checkpoint_sha256": "91cee51264124a07ddf84a244cf15bf7ee44aeeb020b6e794c882387863390d0"
+}

@@ -1,0 +1,140 @@
+{
+  "plan": {
+    "reference_config": "configs/phase1.json",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "protocol": "tinyshakespeare-raw-bytes-90-5-5-contiguous-v1",
+    "corpus_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+    "training_tokens_per_seed": 204800,
+    "validation_targets": 55769,
+    "primary_metric": "bits_per_byte"
+  },
+  "runs": [
+    {
+      "seed": 42,
+      "checkpoint_sha256": "13cbc572a8ae3ee39f3903a016c1f9e6de32c9a2160379f1851e89fa4019694e",
+      "benchmark_sha256": "043786c00b0353d94749a1f1b2f5150c5c24cc8c7bd99d507180cc66e75ee8aa",
+      "initial_bits_per_byte": 8.034757269909868,
+      "bits_per_byte": 3.58936022151492,
+      "nats_per_byte": 2.4879549175570874,
+      "perplexity": 12.036635021539215,
+      "train_wall_s": 36.01307640003506,
+      "train_cpu_s": 140.4375,
+      "train_tokens_s": 5686.823245119948,
+      "forward_median_ms": 3.93295,
+      "greedy_32_median_ms": 127.1969,
+      "greedy_tokens_s": 250.99789310799787,
+      "peak_working_set_mib": 270.5625
+    },
+    {
+      "seed": 43,
+      "checkpoint_sha256": "82ce2c8aa8aa5964e0368ce3d63b6c8746195e144f687c5fdf6867600c232bb0",
+      "benchmark_sha256": "4e7ac3ffbc7af567d7886000eb86636fc9fa1047795370d5a5fc759d3bda4dc8",
+      "initial_bits_per_byte": 8.00710494971592,
+      "bits_per_byte": 3.612097436636327,
+      "nats_per_byte": 2.5037151541122755,
+      "perplexity": 12.227837981096702,
+      "train_wall_s": 39.5439025000087,
+      "train_cpu_s": 153.234375,
+      "train_tokens_s": 5179.053837692295,
+      "forward_median_ms": 4.7417,
+      "greedy_32_median_ms": 155.6548,
+      "greedy_tokens_s": 210.02804497921232,
+      "peak_working_set_mib": 270.5859375
+    },
+    {
+      "seed": 44,
+      "checkpoint_sha256": "736d235a94ea7abc796a23116410b362de6060597259934a6edd354b56a3c867",
+      "benchmark_sha256": "88f61c68cf4cec4cd0d8b4b90868be1089255aee9a4737e7c0e312e39bb6191f",
+      "initial_bits_per_byte": 7.991106230637742,
+      "bits_per_byte": 3.5910523172990265,
+      "nats_per_byte": 2.4891277889790784,
+      "perplexity": 12.050760728972886,
+      "train_wall_s": 38.51207840000279,
+      "train_cpu_s": 149.859375,
+      "train_tokens_s": 5317.812190577208,
+      "forward_median_ms": 4.2172,
+      "greedy_32_median_ms": 174.18325,
+      "greedy_tokens_s": 177.77243472848954,
+      "peak_working_set_mib": 270.296875
+    }
+  ],
+  "statistics": {
+    "initial_bits_per_byte": {
+      "mean": 8.010989483421177,
+      "sample_sd": 0.022083263095942583,
+      "min": 7.991106230637742,
+      "max": 8.034757269909868
+    },
+    "bits_per_byte": {
+      "mean": 3.597503325150091,
+      "sample_sd": 0.01266715692608879,
+      "min": 3.58936022151492,
+      "max": 3.612097436636327
+    },
+    "nats_per_byte": {
+      "mean": 2.4935992868828136,
+      "sample_sd": 0.008780204109028692,
+      "min": 2.4879549175570874,
+      "max": 2.5037151541122755
+    },
+    "perplexity": {
+      "mean": 12.105077910536268,
+      "sample_sd": 0.10654768930214994,
+      "min": 12.036635021539215,
+      "max": 12.227837981096702
+    },
+    "train_wall_s": {
+      "mean": 38.02301910001552,
+      "sample_sd": 1.8155075010150177,
+      "min": 36.01307640003506,
+      "max": 39.5439025000087
+    },
+    "train_cpu_s": {
+      "mean": 147.84375,
+      "sample_sd": 6.632274161015586,
+      "min": 140.4375,
+      "max": 153.234375
+    },
+    "train_tokens_s": {
+      "mean": 5394.563091129817,
+      "sample_sd": 262.44136170120925,
+      "min": 5179.053837692295,
+      "max": 5686.823245119948
+    },
+    "forward_median_ms": {
+      "mean": 4.297283333333334,
+      "sample_sd": 0.4102793509711807,
+      "min": 3.93295,
+      "max": 4.7417
+    },
+    "greedy_32_median_ms": {
+      "mean": 152.34498333333332,
+      "sample_sd": 23.66739183678322,
+      "min": 127.1969,
+      "max": 174.18325
+    },
+    "greedy_tokens_s": {
+      "mean": 212.93279093856657,
+      "sample_sd": 36.69904767890531,
+      "min": 177.77243472848954,
+      "max": 250.99789310799787
+    },
+    "peak_working_set_mib": {
+      "mean": 270.4817708333333,
+      "sample_sd": 0.16055273585206617,
+      "min": 270.296875,
+      "max": 270.5859375
+    }
+  },
+  "total_training_tokens": 614400,
+  "total_train_wall_s": 114.06905730004655,
+  "total_train_cpu_s": 443.53125,
+  "audit": {
+    "validation_windows": 436,
+    "exact_matches_in_train": 0
+  }
+}
