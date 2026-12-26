@@ -1,0 +1,8 @@
+test_overfit (tests.test_t1_adapter.AdapterTests.test_overfit) ... ok
+test_probe_is_read_only (tests.test_t1_adapter.AdapterTests.test_probe_is_read_only) ... ok
+test_stream (tests.test_t1_adapter.AdapterTests.test_stream) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.100s
+
+OK

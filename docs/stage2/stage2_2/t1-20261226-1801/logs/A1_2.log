@@ -1,0 +1,13 @@
+test_causality (tests.test_recursive_gpt.RecursiveTests.test_causality) ... ok
+test_contract (tests.test_recursive_gpt.RecursiveTests.test_contract) ... ok
+test_gradient_sum (tests.test_recursive_gpt.RecursiveTests.test_gradient_sum) ... ok
+test_initialization (tests.test_recursive_gpt.RecursiveTests.test_initialization) ... ok
+test_reference (tests.test_recursive_gpt.RecursiveTests.test_reference) ... ok
+test_registration (tests.test_recursive_gpt.RecursiveTests.test_registration) ... ok
+test_trace (tests.test_recursive_gpt.RecursiveTests.test_trace) ... ok
+test_zero_and_nonfinite (tests.test_recursive_gpt.RecursiveTests.test_zero_and_nonfinite) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.919s
+
+OK

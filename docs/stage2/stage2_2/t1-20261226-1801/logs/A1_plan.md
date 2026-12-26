@@ -1,0 +1,2 @@
+# II.2A.1 · 2026-12-26T18:01:39.177275+07:00
+Mục tiêu kiểm nguồn, tính đúng và tài nguyên trước khi khóa protocol. Đầu vào gồm báo cáo, mã, test, manifest I–II.1 và prompt II.2 hiện hành. Dự kiến dùng Get-Content, git status, Python hashlib, zipfile, psutil và unittest cho M1. Yêu cầu SHA-256 khớp hoặc giải thích được thay đổi prompt, 2 block vật lý, 6 lượt, 443.648 tham số, không lỗi test. Rủi ro gồm khác biệt prompt lịch sử, hash xuống dòng và chạy nhầm corpus.

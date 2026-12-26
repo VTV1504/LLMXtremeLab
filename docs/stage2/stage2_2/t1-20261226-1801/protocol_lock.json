@@ -1,0 +1,150 @@
+{
+  "schema": "t1-v1",
+  "run": "t1-20261226-1801",
+  "output": "runs/stage2_2/t1-20261226-1801",
+  "request": "437fb11ceb87704dba4d3390fbfe0558eceec24e524770d9a6fef9963a3a85f6",
+  "snapshot": "ae61471556ac3324b8dea1c8cc8e314b6cb739b4ca9434db0624efea7234ce33",
+  "config": {
+    "model": {
+      "context": 128,
+      "width": 128,
+      "heads": 4,
+      "layers": 2,
+      "dropout": 0.1
+    },
+    "threads": 4,
+    "steps": 4000,
+    "batch_size": 4,
+    "learning_rate": 0.001,
+    "weight_decay": 0.1,
+    "clip_norm": 1.0
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "milestones": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    1000,
+    1300,
+    2000,
+    4000
+  ],
+  "recurrence": {
+    "prelude": 0,
+    "core": 2,
+    "coda": 0,
+    "rounds": 3
+  },
+  "physical": 2,
+  "effective": 6,
+  "parameters": 443648,
+  "initialization": "physical",
+  "projection_sigma": 0.01,
+  "dtype": "float32",
+  "device": "cpu",
+  "tied": true,
+  "optimizer": "AdamW",
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "eps": 1e-08,
+  "decay": "ndim>=2",
+  "schedule": "constant",
+  "loss": "mean CE",
+  "clip": "global L2 before step",
+  "data": {
+    "path": "data/tinyshakespeare.txt",
+    "sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+    "bytes": 1115394,
+    "protocol": "tinyshakespeare-raw-bytes-90-5-5-contiguous-v1",
+    "tokenizer": "raw_bytes",
+    "splits_half_open": {
+      "train": [
+        0,
+        1003854
+      ],
+      "validation": [
+        1003854,
+        1059624
+      ],
+      "test": [
+        1059624,
+        1115394
+      ]
+    },
+    "test_locked": true,
+    "validation_targets": 55769,
+    "validation_stride": 128,
+    "tail_targets": 89
+  },
+  "sampler": "CPU randint with replacement, own generator per seed, little-endian int64 starts/X/Y",
+  "labels_per_step": 512,
+  "labels_per_seed": 2048000,
+  "total_labels": 6144000,
+  "train_probe": 8192,
+  "metrics": {
+    "bpb": "CE/ln(2)",
+    "ppl": "exp(CE)",
+    "delta": "control_bpb - M1_bpb",
+    "primary": "GPT2 step 4000 vs M1 step 4000, paired mean",
+    "threshold": 0.02,
+    "secondary": "GPT6 step 4000, GPT2 closest saved checkpoint, supplementary directly scored points",
+    "aggregation": "paired by seed, mean, sample SD, min, max, signs"
+  },
+  "cost": {
+    "forward": "2*(L*(12*d^2+2*T*d)+d*V)",
+    "train_factor": 3,
+    "train_flops": 8454144,
+    "comparison_flops": 2949120,
+    "matched_steps": [
+      [
+        400,
+        1147
+      ],
+      [
+        1000,
+        2867
+      ],
+      [
+        1300,
+        3727
+      ]
+    ]
+  },
+  "diagnostics": {
+    "hidden": [
+      0,
+      400,
+      2000,
+      4000
+    ],
+    "gradient": [
+      0,
+      4000
+    ],
+    "fixture": "validation[0:513], 4 windows, starts 0/128/256/384",
+    "labels": 512,
+    "eps": 1e-12,
+    "reduce": "feature L2 then mean over positions, CE mean over labels",
+    "gradient_atol": 1e-06,
+    "gradient_rtol": 1e-05,
+    "dropout": false
+  },
+  "time": {
+    "seconds": 2100,
+    "reserve": 120,
+    "clock": "monotonic from B1, inclusive",
+    "window": 100
+  },
+  "min_free": {
+    "ram": 2147483648,
+    "disk": 1073741824
+  }
+}

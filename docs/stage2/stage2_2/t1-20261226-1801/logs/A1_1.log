@@ -1,0 +1,8 @@
+Matched 42
+Matched 19
+Matched 5
+Matched 5
+Matched 11
+Historical changes {'docs/phase1_5/experiment_manifest.json': ['d33747376e30c29f419bdd39e0fc76d603abb9b5ed5da08e1aa50ebe9db4301a', '97e99a7298c1685b36c185dba4d2d69e4831a5d09d2c0e933528c95dbc5f9d26'], 'prompts/phase_2/2-1.md': ['83a2e5fd6984aa94635f463bbbe126bfcd1701100b205dd08d384a05342fb0d0', '9f28fd2058af8f931600bac70f53148a4b7e01fc3448a6fdfbf6185b86be9ddd'], 'prompts/phase_2/2-2.md': ['94e4e94abd07bb80c6b3853f6c367eb2b8ced566c97247e73e979df37f7afbeb', '437fb11ceb87704dba4d3390fbfe0558eceec24e524770d9a6fef9963a3a85f6']}
+P=2 L=6 N=443648. Checkpoints 136. All protected 628
+{'os': 'Windows-11-10.0.29728-SP0', 'python': '3.12.10', 'torch': '2.10.0+cpu', 'threads': 4, 'resources': {'ram': 8085274624, 'disk': 77065408512, 'peak': 210382848}, 'processes': [{'name': 'python.exe', 'pid': 5496}, {'name': 'python.exe', 'pid': 6552}]}

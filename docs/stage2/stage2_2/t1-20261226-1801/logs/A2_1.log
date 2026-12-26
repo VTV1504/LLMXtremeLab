@@ -1,0 +1,61 @@
+runs\phase1_5\calibration\B-d2-s42-lr10\point-0.json checkpoint
+runs\phase1_5\calibration\B-d2-s42-lr10\point-100.json checkpoint
+runs\phase1_5\calibration\B-d2-s42-lr10\point-200.json checkpoint
+runs\phase1_5\calibration\B-d2-s42-lr10\point-300.json checkpoint
+runs\phase1_5\calibration\B-d2-s42-lr10\point-400.json checkpoint
+runs\phase1_5\calibration\B-d2-s42-lr10\point-1000.json checkpoint
+runs\phase1_5\calibration\B-d2-s42-lr10\point-1147.json metric only
+runs\phase1_5\calibration\B-d2-s42-lr10\point-2000.json checkpoint
+runs\phase1_5\calibration\B-d2-s42-lr10\point-2867.json metric only
+runs\phase1_5\calibration\B-d2-s42-lr10\point-3727.json metric only
+runs\phase1_5\calibration\B-d2-s42-lr10\point-4000.json checkpoint
+runs\phase1_5\calibration\B-d6-s42-lr10\point-0.json checkpoint
+runs\phase1_5\calibration\B-d6-s42-lr10\point-100.json checkpoint
+runs\phase1_5\calibration\B-d6-s42-lr10\point-200.json checkpoint
+runs\phase1_5\calibration\B-d6-s42-lr10\point-300.json checkpoint
+runs\phase1_5\calibration\B-d6-s42-lr10\point-400.json checkpoint
+runs\phase1_5\calibration\B-d6-s42-lr10\point-1000.json checkpoint
+runs\phase1_5\calibration\B-d6-s42-lr10\point-1300.json metric only
+runs\phase1_5\calibration\B-d6-s42-lr10\point-2000.json checkpoint
+runs\phase1_5\calibration\B-d6-s42-lr10\point-4000.json checkpoint
+runs\phase1_5\calibration\B-d2-s43-lr10\point-0.json checkpoint
+runs\phase1_5\calibration\B-d2-s43-lr10\point-100.json checkpoint
+runs\phase1_5\calibration\B-d2-s43-lr10\point-200.json checkpoint
+runs\phase1_5\calibration\B-d2-s43-lr10\point-300.json checkpoint
+runs\phase1_5\calibration\B-d2-s43-lr10\point-400.json checkpoint
+runs\phase1_5\calibration\B-d2-s43-lr10\point-1000.json checkpoint
+runs\phase1_5\calibration\B-d2-s43-lr10\point-1147.json metric only
+runs\phase1_5\calibration\B-d2-s43-lr10\point-2000.json checkpoint
+runs\phase1_5\calibration\B-d2-s43-lr10\point-2867.json metric only
+runs\phase1_5\calibration\B-d2-s43-lr10\point-3727.json metric only
+runs\phase1_5\calibration\B-d2-s43-lr10\point-4000.json checkpoint
+runs\phase1_5\calibration\B-d6-s43-lr10\point-0.json checkpoint
+runs\phase1_5\calibration\B-d6-s43-lr10\point-100.json checkpoint
+runs\phase1_5\calibration\B-d6-s43-lr10\point-200.json checkpoint
+runs\phase1_5\calibration\B-d6-s43-lr10\point-300.json checkpoint
+runs\phase1_5\calibration\B-d6-s43-lr10\point-400.json checkpoint
+runs\phase1_5\calibration\B-d6-s43-lr10\point-1000.json checkpoint
+runs\phase1_5\calibration\B-d6-s43-lr10\point-1300.json metric only
+runs\phase1_5\calibration\B-d6-s43-lr10\point-2000.json checkpoint
+runs\phase1_5\calibration\B-d6-s43-lr10\point-4000.json checkpoint
+runs\phase1_5\calibration\B-d2-s44-lr10\point-0.json checkpoint
+runs\phase1_5\calibration\B-d2-s44-lr10\point-100.json checkpoint
+runs\phase1_5\calibration\B-d2-s44-lr10\point-200.json checkpoint
+runs\phase1_5\calibration\B-d2-s44-lr10\point-300.json checkpoint
+runs\phase1_5\calibration\B-d2-s44-lr10\point-400.json checkpoint
+runs\phase1_5\calibration\B-d2-s44-lr10\point-1000.json checkpoint
+runs\phase1_5\calibration\B-d2-s44-lr10\point-1147.json metric only
+runs\phase1_5\calibration\B-d2-s44-lr10\point-2000.json checkpoint
+runs\phase1_5\calibration\B-d2-s44-lr10\point-2867.json metric only
+runs\phase1_5\calibration\B-d2-s44-lr10\point-3727.json metric only
+runs\phase1_5\calibration\B-d2-s44-lr10\point-4000.json checkpoint
+runs\phase1_5\calibration\B-d6-s44-lr10\point-0.json checkpoint
+runs\phase1_5\calibration\B-d6-s44-lr10\point-100.json checkpoint
+runs\phase1_5\calibration\B-d6-s44-lr10\point-200.json checkpoint
+runs\phase1_5\calibration\B-d6-s44-lr10\point-300.json checkpoint
+runs\phase1_5\calibration\B-d6-s44-lr10\point-400.json checkpoint
+runs\phase1_5\calibration\B-d6-s44-lr10\point-1000.json checkpoint
+runs\phase1_5\calibration\B-d6-s44-lr10\point-1300.json metric only
+runs\phase1_5\calibration\B-d6-s44-lr10\point-2000.json checkpoint
+runs\phase1_5\calibration\B-d6-s44-lr10\point-4000.json checkpoint
+Locked 68185df1547e2c27b9a43f6f4feb57cafcb3d8d6265e8519f8ce4ad695ef8d39 GPT2 equivalent 11466.666666666666

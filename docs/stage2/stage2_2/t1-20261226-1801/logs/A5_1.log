@@ -1,0 +1,51 @@
+test_checksum_rejection (test_baseline.DataTests.test_checksum_rejection) ... ok
+test_split_before_sampling (test_baseline.DataTests.test_split_before_sampling) ... ok
+test_validation_targets_once (test_baseline.DataTests.test_validation_targets_once) ... ok
+test_validation_weighting_and_mode (test_baseline.DataTests.test_validation_weighting_and_mode) ... ok
+test_reproducibility_reload_and_no_overwrite (test_baseline.ExperimentTests.test_reproducibility_reload_and_no_overwrite) ... ok
+test_causal_prefix (test_baseline.ModelTests.test_causal_prefix) ... ok
+test_generation_slides_context (test_baseline.ModelTests.test_generation_slides_context) ... ok
+test_independent_blocks_and_tied_classifier (test_baseline.ModelTests.test_independent_blocks_and_tied_classifier) ... ok
+test_independent_samples_and_calls (test_baseline.ModelTests.test_independent_samples_and_calls) ... ok
+test_invalid_settings (test_baseline.ModelTests.test_invalid_settings) ... ok
+test_locked_reference_size (test_baseline.ModelTests.test_locked_reference_size) ... ok
+test_checksum_and_exclusive (test_calibration.CalibrationTests.test_checksum_and_exclusive) ... ok
+test_compute_and_budget (test_calibration.CalibrationTests.test_compute_and_budget) ... ok
+test_diagnostics_and_original (test_calibration.CalibrationTests.test_diagnostics_and_original) ... ok
+test_metadata (test_calibration.CalibrationTests.test_metadata) ... ok
+test_resume_exact (test_calibration.CalibrationTests.test_resume_exact) ... ok
+test_frontier (test_calibration_analysis.AnalysisTests.test_frontier) ... ok
+test_invalid_metric_and_cost (test_calibration_analysis.AnalysisTests.test_invalid_metric_and_cost) ... ok
+test_pairing (test_calibration_analysis.AnalysisTests.test_pairing) ... ok
+test_audit_includes_targets_and_tail (test_phase1_study.PhaseOneStudyTests.test_audit_includes_targets_and_tail) ... ok
+test_only_seed_changes (test_phase1_study.PhaseOneStudyTests.test_only_seed_changes) ... ok
+test_rejects_replay_or_protocol_drift (test_phase1_study.PhaseOneStudyTests.test_rejects_replay_or_protocol_drift) ... ok
+test_rejects_tampered_timings (test_phase1_study.PhaseOneStudyTests.test_rejects_tampered_timings) ... ok
+test_sample_standard_deviation_and_budget (test_phase1_study.PhaseOneStudyTests.test_sample_standard_deviation_and_budget) ... ok
+test_causality (test_recursive_gpt.RecursiveTests.test_causality) ... ok
+test_contract (test_recursive_gpt.RecursiveTests.test_contract) ... ok
+test_gradient_sum (test_recursive_gpt.RecursiveTests.test_gradient_sum) ... ok
+test_initialization (test_recursive_gpt.RecursiveTests.test_initialization) ... ok
+test_reference (test_recursive_gpt.RecursiveTests.test_reference) ... ok
+test_registration (test_recursive_gpt.RecursiveTests.test_registration) ... ok
+test_trace (test_recursive_gpt.RecursiveTests.test_trace) ... ok
+test_zero_and_nonfinite (test_recursive_gpt.RecursiveTests.test_zero_and_nonfinite) ... ok
+test_artifacts_do_not_overwrite (test_scaling.ScalingTests.test_artifacts_do_not_overwrite) ... ok
+test_matched_grid (test_scaling.ScalingTests.test_matched_grid) ... ok
+test_matched_seeds_and_paired_differences (test_scaling.ScalingTests.test_matched_seeds_and_paired_differences) ... ok
+test_monitoring_does_not_change_weights (test_scaling.ScalingTests.test_monitoring_does_not_change_weights) ... ok
+test_overfit (test_t1_adapter.AdapterTests.test_overfit) ... ok
+test_probe_is_read_only (test_t1_adapter.AdapterTests.test_probe_is_read_only) ... ok
+test_stream (test_t1_adapter.AdapterTests.test_stream) ... ok
+test_corrupt_or_incomplete (test_t1_checkpoint.BundleTests.test_corrupt_or_incomplete) ... ok
+test_exact_resume (test_t1_checkpoint.BundleTests.test_exact_resume) ... ok
+test_exclusive_and_interrupted (test_t1_checkpoint.BundleTests.test_exclusive_and_interrupted) ... ok
+test_forged_metadata (test_t1_checkpoint.BundleTests.test_forged_metadata) ... ok
+test_cli_guard (test_t1_gate.GateTests.test_cli_guard) ... ok
+test_lock (test_t1_gate.GateTests.test_lock) ... ok
+test_time_and_resource_guards (test_t1_gate.GateTests.test_time_and_resource_guards) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 14.389s
+
+OK
