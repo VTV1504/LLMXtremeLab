@@ -1,0 +1,404 @@
+[
+  {
+    "seed": 42,
+    "step": 0,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 0,
+    "valid": true,
+    "sha256": "9b1cd79429be978d472dd694e5529eec66a6a233980b0c5e9bfd1c0e752b1157",
+    "targets": 55769,
+    "nats_per_byte": 5.487932199693854,
+    "bits_per_byte": 7.917412569233184,
+    "perplexity": 241.75678489609874
+  },
+  {
+    "seed": 42,
+    "step": 100,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 51200,
+    "valid": true,
+    "sha256": "db3cdcb0f105c353c630171a6a9f36a6be5477f0917fe1303ffdc6992c66804c",
+    "targets": 55769,
+    "nats_per_byte": 2.7620714912646434,
+    "bits_per_byte": 3.984826843028285,
+    "perplexity": 15.832606107493767
+  },
+  {
+    "seed": 42,
+    "step": 200,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 102400,
+    "valid": true,
+    "sha256": "33342ecfe0788389bbbe2d8c3d7876c24bed4dd408d4ddc95828679943e3dad5",
+    "targets": 55769,
+    "nats_per_byte": 2.59854857136562,
+    "bits_per_byte": 3.7489131374182803,
+    "perplexity": 13.444210554891912
+  },
+  {
+    "seed": 42,
+    "step": 300,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 153600,
+    "valid": true,
+    "sha256": "fa1e589a5717c888f5725975b6128eb5632c5d9fff430e9b7d60c745c5fe42bd",
+    "targets": 55769,
+    "nats_per_byte": 2.5575643545345463,
+    "bits_per_byte": 3.6897854110413726,
+    "perplexity": 12.904348589643313
+  },
+  {
+    "seed": 42,
+    "step": 400,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 204800,
+    "valid": true,
+    "sha256": "ae425633766f13c16c71898f718f769de214ba811749c27a450e153ab7015be7",
+    "targets": 55769,
+    "nats_per_byte": 2.5174309794263117,
+    "bits_per_byte": 3.631885189798586,
+    "perplexity": 12.396708321488415
+  },
+  {
+    "seed": 42,
+    "step": 1000,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 512000,
+    "valid": true,
+    "sha256": "4eedc354eccb1ba2c3dea2c1accdab925aa88b631ae2a6bf1a3190dc3eedbbf7",
+    "targets": 55769,
+    "nats_per_byte": 2.3753399796867156,
+    "bits_per_byte": 3.426891209119316,
+    "perplexity": 10.754668933575966
+  },
+  {
+    "seed": 42,
+    "step": 1300,
+    "paired": [
+      6
+    ],
+    "labels": 665600,
+    "valid": true,
+    "sha256": "e70a88dad032dee7ec28dec571d06c72655be7897602d65c7ff06f28efed5081",
+    "targets": 55769,
+    "nats_per_byte": 2.303102178877483,
+    "bits_per_byte": 3.3226740921271114,
+    "perplexity": 10.005172195953886
+  },
+  {
+    "seed": 42,
+    "step": 2000,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 1024000,
+    "valid": true,
+    "sha256": "bedd273825b8239f66b310da8591c6070750c47cdd3b3a5e9d4724e8312d19d8",
+    "targets": 55769,
+    "nats_per_byte": 2.208124471413155,
+    "bits_per_byte": 3.1856502245733225,
+    "perplexity": 9.098635629093073
+  },
+  {
+    "seed": 42,
+    "step": 4000,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 2048000,
+    "valid": true,
+    "sha256": "f07281b803356b0ecd0fef69eee0dda357b3eb94e8f38b2d748c9c2530ec4508",
+    "targets": 55769,
+    "nats_per_byte": 2.0285583661899595,
+    "bits_per_byte": 2.9265910950560725,
+    "perplexity": 7.6031175428602475
+  },
+  {
+    "seed": 43,
+    "step": 0,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 0,
+    "valid": true,
+    "sha256": "6da738606a94a1894309ecbcd03d40da0ad84d42a41f1ad8809af28f56b26860",
+    "targets": 55769,
+    "nats_per_byte": 5.581082043275575,
+    "bits_per_byte": 8.051799386628115,
+    "perplexity": 265.3585799660551
+  },
+  {
+    "seed": 43,
+    "step": 100,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 51200,
+    "valid": true,
+    "sha256": "a4637f8f94b17140604e5d2686ffd7ab8740e773ac3c0de1ccb478e2659b1477",
+    "targets": 55769,
+    "nats_per_byte": 2.66626811364833,
+    "bits_per_byte": 3.846611785240817,
+    "perplexity": 14.386181296437103
+  },
+  {
+    "seed": 43,
+    "step": 200,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 102400,
+    "valid": true,
+    "sha256": "ff372b719f67981eeb756d852e94cb70607d10b0e52cb8e275a7e684aa665ab0",
+    "targets": 55769,
+    "nats_per_byte": 2.579721025449374,
+    "bits_per_byte": 3.7217507302928032,
+    "perplexity": 13.19345700746848
+  },
+  {
+    "seed": 43,
+    "step": 300,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 153600,
+    "valid": true,
+    "sha256": "9056c9b2cc650aa671b31ce2ce7c79a2c81b6849ae0f43c52f09d64287422105",
+    "targets": 55769,
+    "nats_per_byte": 2.5329805686844113,
+    "bits_per_byte": 3.654318505109107,
+    "perplexity": 12.590978540734387
+  },
+  {
+    "seed": 43,
+    "step": 400,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 204800,
+    "valid": true,
+    "sha256": "fe556c1d047835e4ba136698b2f3e2a49f5f10329c9a8f69010db94e9d6544a7",
+    "targets": 55769,
+    "nats_per_byte": 2.5099392705065515,
+    "bits_per_byte": 3.6210769384922643,
+    "perplexity": 12.304182811031188
+  },
+  {
+    "seed": 43,
+    "step": 1000,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 512000,
+    "valid": true,
+    "sha256": "4a4f624ddfaa91656c571d4fca60bfe2b485f15007452497b3baf322bcb86a93",
+    "targets": 55769,
+    "nats_per_byte": 2.346388818902649,
+    "bits_per_byte": 3.3851235130281636,
+    "perplexity": 10.447772720530944
+  },
+  {
+    "seed": 43,
+    "step": 1300,
+    "paired": [
+      6
+    ],
+    "labels": 665600,
+    "valid": true,
+    "sha256": "d68eb142219f4583c16845b123e3eab7a303c40dc046f6ed20e81b46307259dd",
+    "targets": 55769,
+    "nats_per_byte": 2.300543188649044,
+    "bits_per_byte": 3.318982249614859,
+    "perplexity": 9.979601789234893
+  },
+  {
+    "seed": 43,
+    "step": 2000,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 1024000,
+    "valid": true,
+    "sha256": "7f9babdfd8314dfa10450d317ec5f9c55be04a720035a25bff8212f8c044c726",
+    "targets": 55769,
+    "nats_per_byte": 2.206183316993231,
+    "bits_per_byte": 3.1828497307180985,
+    "perplexity": 9.080990903435541
+  },
+  {
+    "seed": 43,
+    "step": 4000,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 2048000,
+    "valid": true,
+    "sha256": "0c2961471989df8ec8dacfa051520b2c4879cbca7beb13d27b8b5ab4c6786121",
+    "targets": 55769,
+    "nats_per_byte": 2.015889898367649,
+    "bits_per_byte": 2.908314359353164,
+    "perplexity": 7.507405237121523
+  },
+  {
+    "seed": 44,
+    "step": 0,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 0,
+    "valid": true,
+    "sha256": "e2c609eb722eaf186e3a495e37b3c72b84ed046931b6e7f367e48e7fd456eb43",
+    "targets": 55769,
+    "nats_per_byte": 5.586812006539916,
+    "bits_per_byte": 8.060065976214057,
+    "perplexity": 266.8834394033437
+  },
+  {
+    "seed": 44,
+    "step": 100,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 51200,
+    "valid": true,
+    "sha256": "70ee7b4767bf87c2a851dbaa99e60c475155652cde43584970eabef0ffb6e400",
+    "targets": 55769,
+    "nats_per_byte": 2.716186424938978,
+    "bits_per_byte": 3.9186286853893866,
+    "perplexity": 15.12254119283945
+  },
+  {
+    "seed": 44,
+    "step": 200,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 102400,
+    "valid": true,
+    "sha256": "a54ceba2da698d08c169ae37c0697e17d89da3cea1bf08d715422837330d9164",
+    "targets": 55769,
+    "nats_per_byte": 2.5652738647537547,
+    "bits_per_byte": 3.7009078832023077,
+    "perplexity": 13.004219279355267
+  },
+  {
+    "seed": 44,
+    "step": 300,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 153600,
+    "valid": true,
+    "sha256": "77e682e6aa35e07be3feb3204a70b2668257ccba5f3f6bf309380c741231d34a",
+    "targets": 55769,
+    "nats_per_byte": 2.525557636083894,
+    "bits_per_byte": 3.6436094770574874,
+    "perplexity": 12.497862579958895
+  },
+  {
+    "seed": 44,
+    "step": 400,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 204800,
+    "valid": true,
+    "sha256": "57371f671ed9d8dd92f62d2b4cf31a362a3fa32364e14aa9c0c5bacd29e9c497",
+    "targets": 55769,
+    "nats_per_byte": 2.516891343509506,
+    "bits_per_byte": 3.631106659737525,
+    "perplexity": 12.390020417106978
+  },
+  {
+    "seed": 44,
+    "step": 1000,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 512000,
+    "valid": true,
+    "sha256": "e8ea83a87454acc0dd890994845c1e9b69a2ca9e1bd2dbd725a174cf1c0a511c",
+    "targets": 55769,
+    "nats_per_byte": 2.3750202980828807,
+    "bits_per_byte": 3.4264300060547996,
+    "perplexity": 10.751231413247847
+  },
+  {
+    "seed": 44,
+    "step": 1300,
+    "paired": [
+      6
+    ],
+    "labels": 665600,
+    "valid": true,
+    "sha256": "76750a89e739010cecdf2b40e84382a087e09b5012b0e95627fb9a65d98608d1",
+    "targets": 55769,
+    "nats_per_byte": 2.3020499544643522,
+    "bits_per_byte": 3.321156053184385,
+    "perplexity": 9.994650046313915
+  },
+  {
+    "seed": 44,
+    "step": 2000,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 1024000,
+    "valid": true,
+    "sha256": "696fcf9735f0db95ef05d676b000f5aa1aaf396b546be061eb24717e0d1c66f7",
+    "targets": 55769,
+    "nats_per_byte": 2.1975990917455683,
+    "bits_per_byte": 3.170465311523422,
+    "perplexity": 9.003371260937636
+  },
+  {
+    "seed": 44,
+    "step": 4000,
+    "paired": [
+      2,
+      6
+    ],
+    "labels": 2048000,
+    "valid": true,
+    "sha256": "8fc727dd07cb03d9ff4895c40f8a7b0a6547733a833cf2d187e22d2ed05fd316",
+    "targets": 55769,
+    "nats_per_byte": 1.9692813732588614,
+    "bits_per_byte": 2.841072471315567,
+    "perplexity": 7.165525299582714
+  }
+]
