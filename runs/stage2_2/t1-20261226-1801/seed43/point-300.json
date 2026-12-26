@@ -1,0 +1,25 @@
+{
+  "seed": 43,
+  "step": 300,
+  "labels": 153600,
+  "stream": {
+    "starts": "4149c4e6221a3b00f13c2963fbf9e116bd8b236b3c02dddb37e5825e278c5366",
+    "inputs": "8b6fa4ee3ae34f99b5e905df6695240161c65c328cec6790c135666fe47695ed",
+    "targets": "688aacfc4bc47dafdc40660ec97471554faf3a91fb870ee1402490d3d4e35446"
+  },
+  "validation": {
+    "targets": 55769,
+    "nats_per_byte": 2.5329805686844113,
+    "bits_per_byte": 3.654318505109107,
+    "perplexity": 12.590978540734387
+  },
+  "train_probe": {
+    "targets": 8192,
+    "nats_per_byte": 2.5112034678459167,
+    "bits_per_byte": 3.6229007897244716,
+    "perplexity": 12.319747562589752
+  },
+  "train_wall_s": 32.344999999855645,
+  "peak": 379326464,
+  "checkpoint": "9056c9b2cc650aa671b31ce2ce7c79a2c81b6849ae0f43c52f09d64287422105"
+}
