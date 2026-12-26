@@ -1,0 +1,196 @@
+{
+  "seed": 44,
+  "step": 4000,
+  "labels": 2048000,
+  "stream": {
+    "starts": "c0cea20ec9446147e7f5af0f430162677bbce33ef46879304488d63badaed6e6",
+    "inputs": "29093bcc6b961cff4f39a1b919c212a17ca78b16906714b2d4e5c4364aa82f9d",
+    "targets": "ceb37bf024aff4c454d3e64e48d2d3793c4d09ac9abb1b7e48de080afb1f5429"
+  },
+  "validation": {
+    "targets": 55769,
+    "nats_per_byte": 1.9692813732588614,
+    "bits_per_byte": 2.841072471315567,
+    "perplexity": 7.165525299582714
+  },
+  "train_probe": {
+    "targets": 8192,
+    "nats_per_byte": 1.892174832522869,
+    "bits_per_byte": 2.7298312473756483,
+    "perplexity": 6.633780365150644
+  },
+  "train_wall_s": 403.6870000005001,
+  "peak": 383000576,
+  "probe": {
+    "rounds": [
+      {
+        "round": 1,
+        "physical": 2,
+        "effective": 2,
+        "finite": true,
+        "nonfinite": 0,
+        "zero_input": 0,
+        "zero_output": 0,
+        "input_norm": 1.064572811126709,
+        "output_norm": 23.884965896606445,
+        "update_norm": 23.787097930908203,
+        "ratio": 22.370458602905273,
+        "cosine": 0.11298256367444992,
+        "bpb": 3.3823274161052796
+      },
+      {
+        "round": 2,
+        "physical": 2,
+        "effective": 4,
+        "finite": true,
+        "nonfinite": 0,
+        "zero_input": 0,
+        "zero_output": 0,
+        "input_norm": 23.884965896606445,
+        "output_norm": 32.69711685180664,
+        "update_norm": 12.129658699035645,
+        "ratio": 0.5033517479896545,
+        "cosine": 0.9568983912467957,
+        "bpb": 3.1168250712521983
+      },
+      {
+        "round": 3,
+        "physical": 2,
+        "effective": 6,
+        "finite": true,
+        "nonfinite": 0,
+        "zero_input": 0,
+        "zero_output": 0,
+        "input_norm": 32.69711685180664,
+        "output_norm": 43.41884231567383,
+        "update_norm": 12.923454284667969,
+        "ratio": 0.3820967376232147,
+        "cosine": 0.9815401434898376,
+        "bpb": 3.0464700644719387
+      }
+    ],
+    "blocks": [
+      {
+        "round": 1,
+        "physical": 1,
+        "effective": 1,
+        "finite": true,
+        "nonfinite": 0,
+        "zero_input": 0,
+        "zero_output": 0,
+        "input_norm": 1.064572811126709,
+        "output_norm": 18.261898040771484,
+        "update_norm": 18.145780563354492,
+        "ratio": 17.024213790893555,
+        "cosine": 0.13673119246959686
+      },
+      {
+        "round": 1,
+        "physical": 2,
+        "effective": 2,
+        "finite": true,
+        "nonfinite": 0,
+        "zero_input": 0,
+        "zero_output": 0,
+        "input_norm": 18.261898040771484,
+        "output_norm": 23.884965896606445,
+        "update_norm": 9.982585906982422,
+        "ratio": 0.5617945790290833,
+        "cosine": 0.9193507432937622
+      },
+      {
+        "round": 2,
+        "physical": 1,
+        "effective": 3,
+        "finite": true,
+        "nonfinite": 0,
+        "zero_input": 0,
+        "zero_output": 0,
+        "input_norm": 23.884965896606445,
+        "output_norm": 24.95842742919922,
+        "update_norm": 3.8550398349761963,
+        "ratio": 0.1605825424194336,
+        "cosine": 0.9885333776473999
+      },
+      {
+        "round": 2,
+        "physical": 2,
+        "effective": 4,
+        "finite": true,
+        "nonfinite": 0,
+        "zero_input": 0,
+        "zero_output": 0,
+        "input_norm": 24.95842742919922,
+        "output_norm": 32.69711685180664,
+        "update_norm": 10.813641548156738,
+        "ratio": 0.4358690083026886,
+        "cosine": 0.9651699662208557
+      },
+      {
+        "round": 3,
+        "physical": 1,
+        "effective": 5,
+        "finite": true,
+        "nonfinite": 0,
+        "zero_input": 0,
+        "zero_output": 0,
+        "input_norm": 32.69711685180664,
+        "output_norm": 34.705970764160156,
+        "update_norm": 4.717177867889404,
+        "ratio": 0.14685270190238953,
+        "cosine": 0.9907684326171875
+      },
+      {
+        "round": 3,
+        "physical": 2,
+        "effective": 6,
+        "finite": true,
+        "nonfinite": 0,
+        "zero_input": 0,
+        "zero_output": 0,
+        "input_norm": 34.705970764160156,
+        "output_norm": 43.41884231567383,
+        "update_norm": 10.951568603515625,
+        "ratio": 0.3064965605735779,
+        "cosine": 0.9858369827270508
+      }
+    ],
+    "labels": 512,
+    "gradient": {
+      "max_error": 1.862645149230957e-09,
+      "blocks": [
+        {
+          "norms": [
+            0.8252472877502441,
+            0.14436617493629456,
+            0.14099764823913574
+          ],
+          "sum_norm": 0.8781777024269104,
+          "alignment": 0.790715754032135,
+          "zero_norms": 0,
+          "cosines": {
+            "1,2": 0.04585793614387512,
+            "1,3": 0.034869417548179626,
+            "2,3": 0.7467050552368164
+          }
+        },
+        {
+          "norms": [
+            0.22909162938594818,
+            0.21667912602424622,
+            0.2242228388786316
+          ],
+          "sum_norm": 0.5601066946983337,
+          "alignment": 0.8359881639480591,
+          "zero_norms": 0,
+          "cosines": {
+            "1,2": 0.6502373814582825,
+            "1,3": 0.29339271783828735,
+            "2,3": 0.7133455276489258
+          }
+        }
+      ]
+    }
+  },
+  "checkpoint": "8fc727dd07cb03d9ff4895c40f8a7b0a6547733a833cf2d187e22d2ed05fd316"
+}

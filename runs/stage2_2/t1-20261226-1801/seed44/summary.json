@@ -1,0 +1,848 @@
+{
+  "seed": 44,
+  "points": [
+    {
+      "seed": 44,
+      "step": 0,
+      "labels": 0,
+      "stream": {
+        "starts": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "inputs": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "targets": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 5.586812006539916,
+        "bits_per_byte": 8.060065976214057,
+        "perplexity": 266.8834394033437
+      },
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 5.595787137746811,
+        "bits_per_byte": 8.073014353497571,
+        "perplexity": 269.289534647703
+      },
+      "train_wall_s": 0.0,
+      "peak": 291332096,
+      "probe": {
+        "rounds": [
+          {
+            "round": 1,
+            "physical": 2,
+            "effective": 2,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.3215325176715851,
+            "output_norm": 0.5375101566314697,
+            "update_norm": 0.4355054199695587,
+            "ratio": 1.3591978549957275,
+            "cosine": 0.58491051197052,
+            "bpb": 8.017487217922413
+          },
+          {
+            "round": 2,
+            "physical": 2,
+            "effective": 4,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.5375101566314697,
+            "output_norm": 0.8656708598136902,
+            "update_norm": 0.44820621609687805,
+            "ratio": 0.8357388973236084,
+            "cosine": 0.8989263772964478,
+            "bpb": 8.040563850015184
+          },
+          {
+            "round": 3,
+            "physical": 2,
+            "effective": 6,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.8656708598136902,
+            "output_norm": 1.2294087409973145,
+            "update_norm": 0.45693862438201904,
+            "ratio": 0.5289682745933533,
+            "cosine": 0.9635555744171143,
+            "bpb": 8.048905696512634
+          }
+        ],
+        "blocks": [
+          {
+            "round": 1,
+            "physical": 1,
+            "effective": 1,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.3215325176715851,
+            "output_norm": 0.4425216615200043,
+            "update_norm": 0.30475756525993347,
+            "ratio": 0.9512889385223389,
+            "cosine": 0.723447859287262
+          },
+          {
+            "round": 1,
+            "physical": 2,
+            "effective": 2,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.4425216615200043,
+            "output_norm": 0.5375101566314697,
+            "update_norm": 0.30848702788352966,
+            "ratio": 0.699577808380127,
+            "cosine": 0.8179597854614258
+          },
+          {
+            "round": 2,
+            "physical": 1,
+            "effective": 3,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.5375101566314697,
+            "output_norm": 0.7076889872550964,
+            "update_norm": 0.316751092672348,
+            "ratio": 0.5911211967468262,
+            "cosine": 0.905645489692688
+          },
+          {
+            "round": 2,
+            "physical": 2,
+            "effective": 4,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.7076889872550964,
+            "output_norm": 0.8656708598136902,
+            "update_norm": 0.31981000304222107,
+            "ratio": 0.4534560441970825,
+            "cosine": 0.9363945722579956
+          },
+          {
+            "round": 3,
+            "physical": 1,
+            "effective": 5,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.8656708598136902,
+            "output_norm": 1.0504350662231445,
+            "update_norm": 0.3215963542461395,
+            "ratio": 0.3727300763130188,
+            "cosine": 0.9616436958312988
+          },
+          {
+            "round": 3,
+            "physical": 2,
+            "effective": 6,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 1.0504350662231445,
+            "output_norm": 1.2294087409973145,
+            "update_norm": 0.32741594314575195,
+            "ratio": 0.312810480594635,
+            "cosine": 0.9705994725227356
+          }
+        ],
+        "labels": 512,
+        "gradient": {
+          "max_error": 7.450580596923828e-09,
+          "blocks": [
+            {
+              "norms": [
+                2.1522488594055176,
+                1.1782948970794678,
+                0.8883959650993347
+              ],
+              "sum_norm": 3.2637016773223877,
+              "alignment": 0.7735833525657654,
+              "zero_norms": 0,
+              "cosines": {
+                "1,2": 0.36418935656547546,
+                "1,3": 0.11549163609743118,
+                "2,3": 0.7418572902679443
+              }
+            },
+            {
+              "norms": [
+                1.4624210596084595,
+                0.9824175238609314,
+                0.8691698312759399
+              ],
+              "sum_norm": 2.741219997406006,
+              "alignment": 0.8271614909172058,
+              "zero_norms": 0,
+              "cosines": {
+                "1,2": 0.5829183459281921,
+                "1,3": 0.2387746423482895,
+                "2,3": 0.8039997816085815
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "step": 100,
+      "labels": 51200,
+      "stream": {
+        "starts": "dc572542a64e03716db5ff51345bce45d740dc12ec5a8d06080d1f6f3536edc5",
+        "inputs": "a2b8171509fab6b3e39a66bae7ddacc268f5b5dfef58b51f7c081701aaf036ce",
+        "targets": "c8d044fb54d19e71613213c20986f7ee6048ac8d681a5c6c40eab833cd0b79f0"
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 2.716186424938978,
+        "bits_per_byte": 3.9186286853893866,
+        "perplexity": 15.12254119283945
+      },
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 2.7003772854804993,
+        "bits_per_byte": 3.8958209182919172,
+        "perplexity": 14.885346690762299
+      },
+      "train_wall_s": 10.109000000054948,
+      "peak": 370667520
+    },
+    {
+      "seed": 44,
+      "step": 200,
+      "labels": 102400,
+      "stream": {
+        "starts": "65f1364db9a8592e20bb73e6388bc210350da3cfd115269cc7f42620fdf14f12",
+        "inputs": "697dbb912fec391355a93187a2f2ff7a2a2bb63905f86495a7fafe11a33040bf",
+        "targets": "abb6e326bfb0e630f9ea41a6dcca1dcb7525f2d83f5e70792f428374abe88369"
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 2.5652738647537547,
+        "bits_per_byte": 3.7009078832023077,
+        "perplexity": 13.004219279355267
+      },
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 2.5783674120903015,
+        "bits_per_byte": 3.7197978790123885,
+        "perplexity": 13.175610249340938
+      },
+      "train_wall_s": 21.171000000205822,
+      "peak": 370667520
+    },
+    {
+      "seed": 44,
+      "step": 300,
+      "labels": 153600,
+      "stream": {
+        "starts": "e33406a13b63949ca3ed054d8f7208c882c646ec34d26f494ce4abc5e29eb587",
+        "inputs": "3efc1d8b7d520f0684aa5463d05e7e1aaae951dcc169cf4e2f22f7ad72ffcefe",
+        "targets": "efc2d4afbd97905e1d37437ab9d49f2da46d7a4aa6547cc259808677c9afbe2c"
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 2.525557636083894,
+        "bits_per_byte": 3.6436094770574874,
+        "perplexity": 12.497862579958895
+      },
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 2.5198627561330795,
+        "bits_per_byte": 3.635393501993989,
+        "perplexity": 12.426891031957457
+      },
+      "train_wall_s": 33.57900000025984,
+      "peak": 375521280
+    },
+    {
+      "seed": 44,
+      "step": 400,
+      "labels": 204800,
+      "stream": {
+        "starts": "c87cc951a3b9742a6fd6d5b4dbca49396d5c95e266ca9b922f9735b9405b2062",
+        "inputs": "e734fbbb5e70709d573e2b73550449bc59422da0ead94ca0919d70ff45dd61b9",
+        "targets": "0c59ff2c85104353874fa2e620360d3039ef214cb22020673a38f4d21a681229"
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 2.516891343509506,
+        "bits_per_byte": 3.631106659737525,
+        "perplexity": 12.390020417106978
+      },
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 2.5108022689819336,
+        "bits_per_byte": 3.622321982112993,
+        "perplexity": 12.31480588522704
+      },
+      "train_wall_s": 44.111000000382774,
+      "peak": 380166144,
+      "probe": {
+        "rounds": [
+          {
+            "round": 1,
+            "physical": 2,
+            "effective": 2,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.5842763781547546,
+            "output_norm": 17.439289093017578,
+            "update_norm": 17.306331634521484,
+            "ratio": 29.849445343017578,
+            "cosine": 0.24615482985973358,
+            "bpb": 4.110099864420694
+          },
+          {
+            "round": 2,
+            "physical": 2,
+            "effective": 4,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 17.439289093017578,
+            "output_norm": 27.983169555664062,
+            "update_norm": 12.392942428588867,
+            "ratio": 0.7191140055656433,
+            "cosine": 0.9570214152336121,
+            "bpb": 3.918361566453275
+          },
+          {
+            "round": 3,
+            "physical": 2,
+            "effective": 6,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 27.983169555664062,
+            "output_norm": 38.0402946472168,
+            "update_norm": 11.388317108154297,
+            "ratio": 0.40683281421661377,
+            "cosine": 0.9862968921661377,
+            "bpb": 3.894071424776015
+          }
+        ],
+        "blocks": [
+          {
+            "round": 1,
+            "physical": 1,
+            "effective": 1,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.5842763781547546,
+            "output_norm": 12.148390769958496,
+            "update_norm": 11.98481559753418,
+            "ratio": 20.89834213256836,
+            "cosine": 0.3055000901222229
+          },
+          {
+            "round": 1,
+            "physical": 2,
+            "effective": 2,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 12.148390769958496,
+            "output_norm": 17.439289093017578,
+            "update_norm": 6.8365678787231445,
+            "ratio": 0.6506798267364502,
+            "cosine": 0.9496433734893799
+          },
+          {
+            "round": 2,
+            "physical": 1,
+            "effective": 3,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 17.439289093017578,
+            "output_norm": 22.961694717407227,
+            "update_norm": 7.664729118347168,
+            "ratio": 0.4498494863510132,
+            "cosine": 0.9641788601875305
+          },
+          {
+            "round": 2,
+            "physical": 2,
+            "effective": 4,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 22.961694717407227,
+            "output_norm": 27.983169555664062,
+            "update_norm": 5.798795223236084,
+            "ratio": 0.25272154808044434,
+            "cosine": 0.9937888383865356
+          },
+          {
+            "round": 3,
+            "physical": 1,
+            "effective": 5,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 27.983169555664062,
+            "output_norm": 33.303531646728516,
+            "update_norm": 7.106757640838623,
+            "ratio": 0.2583707869052887,
+            "cosine": 0.9877201318740845
+          },
+          {
+            "round": 3,
+            "physical": 2,
+            "effective": 6,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 33.303531646728516,
+            "output_norm": 38.0402946472168,
+            "update_norm": 5.389664173126221,
+            "ratio": 0.16036079823970795,
+            "cosine": 0.9974868297576904
+          }
+        ],
+        "labels": 512
+      }
+    },
+    {
+      "seed": 44,
+      "step": 1000,
+      "labels": 512000,
+      "stream": {
+        "starts": "4aca6f6becddb5ab071626df99d9a08e424887057d85b0fab25702403e176144",
+        "inputs": "9257481f20cc550a93e81ebef708943c81e7482fc118d7de5b843431988ce596",
+        "targets": "d6105dc1653c657d0ae63230b8e045fe738126a2ecc42dca106a0e6b62f5fe9d"
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 2.3750202980828807,
+        "bits_per_byte": 3.4264300060547996,
+        "perplexity": 10.751231413247847
+      },
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 2.3625610321760178,
+        "bits_per_byte": 3.4084550849178514,
+        "perplexity": 10.618109981967962
+      },
+      "train_wall_s": 104.95300000021234,
+      "peak": 380198912
+    },
+    {
+      "seed": 44,
+      "step": 1300,
+      "labels": 665600,
+      "stream": {
+        "starts": "6a47840c4d0ea63b561279855c3c63418ce27be9be88a000e0954cf61981dc02",
+        "inputs": "8b84c1f13338934bd9345245eb5a6ecdd3645b9fcdd514ba770f54f2bf9aec7f",
+        "targets": "2021a4e8467da50372dff9be358d4b273a64f5312d4962af7f8055555f4d6319"
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 2.3020499544643522,
+        "bits_per_byte": 3.321156053184385,
+        "perplexity": 9.994650046313915
+      },
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 2.300190269947052,
+        "bits_per_byte": 3.318473095553658,
+        "perplexity": 9.976080422539669
+      },
+      "train_wall_s": 134.57800000044517,
+      "peak": 380198912
+    },
+    {
+      "seed": 44,
+      "step": 2000,
+      "labels": 1024000,
+      "stream": {
+        "starts": "e457a334a0014fa43f2363a637a24b0bc02afab40c08d6206bd06b93eded7ef9",
+        "inputs": "d2cf0b4a7404a0a839f199106a2a870675593f645ff9351fc5fe8430fbefe19c",
+        "targets": "678f42194b7257dddb0c5fae71e87efe42bef3af46a8dc715aa6b9a154da2b87"
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 2.1975990917455683,
+        "bits_per_byte": 3.170465311523422,
+        "perplexity": 9.003371260937636
+      },
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 2.1701882630586624,
+        "bits_per_byte": 3.1309198449101654,
+        "perplexity": 8.75993305730256
+      },
+      "train_wall_s": 203.68800000019837,
+      "peak": 383000576,
+      "probe": {
+        "rounds": [
+          {
+            "round": 1,
+            "physical": 2,
+            "effective": 2,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.8601992130279541,
+            "output_norm": 28.36299705505371,
+            "update_norm": 28.271211624145508,
+            "ratio": 33.05863952636719,
+            "cosine": 0.11896844208240509,
+            "bpb": 3.665674680811886
+          },
+          {
+            "round": 2,
+            "physical": 2,
+            "effective": 4,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 28.36299705505371,
+            "output_norm": 39.42842102050781,
+            "update_norm": 14.710443496704102,
+            "ratio": 0.5169932842254639,
+            "cosine": 0.9600846767425537,
+            "bpb": 3.45356159819675
+          },
+          {
+            "round": 3,
+            "physical": 2,
+            "effective": 6,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 39.42842102050781,
+            "output_norm": 53.22349548339844,
+            "update_norm": 16.369558334350586,
+            "ratio": 0.40620896220207214,
+            "cosine": 0.981906533241272,
+            "bpb": 3.4345967273208062
+          }
+        ],
+        "blocks": [
+          {
+            "round": 1,
+            "physical": 1,
+            "effective": 1,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 0.8601992130279541,
+            "output_norm": 22.216636657714844,
+            "update_norm": 22.089035034179688,
+            "ratio": 25.775768280029297,
+            "cosine": 0.164717435836792
+          },
+          {
+            "round": 1,
+            "physical": 2,
+            "effective": 2,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 22.216636657714844,
+            "output_norm": 28.36299705505371,
+            "update_norm": 10.109782218933105,
+            "ratio": 0.47268906235694885,
+            "cosine": 0.9461450576782227
+          },
+          {
+            "round": 2,
+            "physical": 1,
+            "effective": 3,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 28.36299705505371,
+            "output_norm": 30.56828498840332,
+            "update_norm": 5.486570358276367,
+            "ratio": 0.1928054690361023,
+            "cosine": 0.9853947162628174
+          },
+          {
+            "round": 2,
+            "physical": 2,
+            "effective": 4,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 30.56828498840332,
+            "output_norm": 39.42842102050781,
+            "update_norm": 11.778912544250488,
+            "ratio": 0.38658806681632996,
+            "cosine": 0.9755420684814453
+          },
+          {
+            "round": 3,
+            "physical": 1,
+            "effective": 5,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 39.42842102050781,
+            "output_norm": 43.05366134643555,
+            "update_norm": 6.433996200561523,
+            "ratio": 0.16428305208683014,
+            "cosine": 0.9910049438476562
+          },
+          {
+            "round": 3,
+            "physical": 2,
+            "effective": 6,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 43.05366134643555,
+            "output_norm": 53.22349548339844,
+            "update_norm": 12.680068969726562,
+            "ratio": 0.2887650430202484,
+            "cosine": 0.9879817962646484
+          }
+        ],
+        "labels": 512
+      }
+    },
+    {
+      "seed": 44,
+      "step": 4000,
+      "labels": 2048000,
+      "stream": {
+        "starts": "c0cea20ec9446147e7f5af0f430162677bbce33ef46879304488d63badaed6e6",
+        "inputs": "29093bcc6b961cff4f39a1b919c212a17ca78b16906714b2d4e5c4364aa82f9d",
+        "targets": "ceb37bf024aff4c454d3e64e48d2d3793c4d09ac9abb1b7e48de080afb1f5429"
+      },
+      "validation": {
+        "targets": 55769,
+        "nats_per_byte": 1.9692813732588614,
+        "bits_per_byte": 2.841072471315567,
+        "perplexity": 7.165525299582714
+      },
+      "train_probe": {
+        "targets": 8192,
+        "nats_per_byte": 1.892174832522869,
+        "bits_per_byte": 2.7298312473756483,
+        "perplexity": 6.633780365150644
+      },
+      "train_wall_s": 403.6870000005001,
+      "peak": 383000576,
+      "probe": {
+        "rounds": [
+          {
+            "round": 1,
+            "physical": 2,
+            "effective": 2,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 1.064572811126709,
+            "output_norm": 23.884965896606445,
+            "update_norm": 23.787097930908203,
+            "ratio": 22.370458602905273,
+            "cosine": 0.11298256367444992,
+            "bpb": 3.3823274161052796
+          },
+          {
+            "round": 2,
+            "physical": 2,
+            "effective": 4,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 23.884965896606445,
+            "output_norm": 32.69711685180664,
+            "update_norm": 12.129658699035645,
+            "ratio": 0.5033517479896545,
+            "cosine": 0.9568983912467957,
+            "bpb": 3.1168250712521983
+          },
+          {
+            "round": 3,
+            "physical": 2,
+            "effective": 6,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 32.69711685180664,
+            "output_norm": 43.41884231567383,
+            "update_norm": 12.923454284667969,
+            "ratio": 0.3820967376232147,
+            "cosine": 0.9815401434898376,
+            "bpb": 3.0464700644719387
+          }
+        ],
+        "blocks": [
+          {
+            "round": 1,
+            "physical": 1,
+            "effective": 1,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 1.064572811126709,
+            "output_norm": 18.261898040771484,
+            "update_norm": 18.145780563354492,
+            "ratio": 17.024213790893555,
+            "cosine": 0.13673119246959686
+          },
+          {
+            "round": 1,
+            "physical": 2,
+            "effective": 2,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 18.261898040771484,
+            "output_norm": 23.884965896606445,
+            "update_norm": 9.982585906982422,
+            "ratio": 0.5617945790290833,
+            "cosine": 0.9193507432937622
+          },
+          {
+            "round": 2,
+            "physical": 1,
+            "effective": 3,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 23.884965896606445,
+            "output_norm": 24.95842742919922,
+            "update_norm": 3.8550398349761963,
+            "ratio": 0.1605825424194336,
+            "cosine": 0.9885333776473999
+          },
+          {
+            "round": 2,
+            "physical": 2,
+            "effective": 4,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 24.95842742919922,
+            "output_norm": 32.69711685180664,
+            "update_norm": 10.813641548156738,
+            "ratio": 0.4358690083026886,
+            "cosine": 0.9651699662208557
+          },
+          {
+            "round": 3,
+            "physical": 1,
+            "effective": 5,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 32.69711685180664,
+            "output_norm": 34.705970764160156,
+            "update_norm": 4.717177867889404,
+            "ratio": 0.14685270190238953,
+            "cosine": 0.9907684326171875
+          },
+          {
+            "round": 3,
+            "physical": 2,
+            "effective": 6,
+            "finite": true,
+            "nonfinite": 0,
+            "zero_input": 0,
+            "zero_output": 0,
+            "input_norm": 34.705970764160156,
+            "output_norm": 43.41884231567383,
+            "update_norm": 10.951568603515625,
+            "ratio": 0.3064965605735779,
+            "cosine": 0.9858369827270508
+          }
+        ],
+        "labels": 512,
+        "gradient": {
+          "max_error": 1.862645149230957e-09,
+          "blocks": [
+            {
+              "norms": [
+                0.8252472877502441,
+                0.14436617493629456,
+                0.14099764823913574
+              ],
+              "sum_norm": 0.8781777024269104,
+              "alignment": 0.790715754032135,
+              "zero_norms": 0,
+              "cosines": {
+                "1,2": 0.04585793614387512,
+                "1,3": 0.034869417548179626,
+                "2,3": 0.7467050552368164
+              }
+            },
+            {
+              "norms": [
+                0.22909162938594818,
+                0.21667912602424622,
+                0.2242228388786316
+              ],
+              "sum_norm": 0.5601066946983337,
+              "alignment": 0.8359881639480591,
+              "zero_norms": 0,
+              "cosines": {
+                "1,2": 0.6502373814582825,
+                "1,3": 0.29339271783828735,
+                "2,3": 0.7133455276489258
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "times": {
+    "train": 403.6870000005001,
+    "cpu": 1587.0625,
+    "evaluation": 15.623999999836087,
+    "probes": 0.39099999994505197,
+    "checkpoint": 1.8890000000828877
+  },
+  "resources": {
+    "ram": 9376882688,
+    "disk": 92915949568,
+    "peak": 383000576
+  },
+  "budget_elapsed": 1293.905999999959
+}
